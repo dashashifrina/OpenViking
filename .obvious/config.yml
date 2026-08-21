@@ -1,0 +1,5 @@
+# Obvious repo policy for dashashifrina/OpenViking
+# Auto-detected from GitHub repo settings on 2026-08-21.
+
+defaultBranch: main
+mergeMethod: squash
